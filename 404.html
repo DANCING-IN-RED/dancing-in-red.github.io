@@ -10,6 +10,19 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/assets/icon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
   <link rel="stylesheet" href="/assets/site.css">
+  <script>
+    // Addresses on this site are all lowercase, but GitHub Pages matches them
+    // exactly, so /Linkinbio or /LINKINBIO would land here. If the lowercase
+    // version is different, go there instead (keeping ?query and #hash).
+    // If that doesn't exist either, this page shows normally: no loop.
+    (function () {
+      var path = location.pathname, lower = path.toLowerCase();
+      if (lower !== path) {
+        document.documentElement.style.visibility = "hidden";
+        location.replace(lower + location.search + location.hash);
+      }
+    })();
+  </script>
 </head>
 <body>
   <main class="page">
