@@ -83,12 +83,6 @@ body {
   overflow: visible;
 }
 
-.note {
-  margin: 0 0 -1.5rem;
-  font-size: 0.875rem;
-  color: color-mix(in srgb, var(--ink) 76%, var(--bg));
-}
-
 .enter {
   display: inline-flex;
   align-items: center;
