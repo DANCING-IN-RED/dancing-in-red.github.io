@@ -16,13 +16,13 @@ assets/fonts/     Instrument Sans (SIL Open Font License)
 .nojekyll
 ```
 
-**The boiling R.** In `index.html` the logo is drawn three times, each through
-an SVG displacement filter with a different noise seed, and `site.css` shows
-them in turn at 8 frames per second, like hand-drawn line boil. To make the
-wobble calmer or stronger, change `scale` (now 9) on the three
-`feDisplacementMap` elements; to change its character, change
-`baseFrequency` (now 0.03). Visitors who ask their device for reduced motion
-see one still frame.
+**The blink.** In `index.html` the R logo is the untouched image. Its eye
+(the almond-shaped opening) has two lids drawn in the logo's pale colour and
+clipped to the eye's outline; at rest they sit outside it, so the logo looks
+exactly as drawn. `site.css` closes them for a moment on a 9-second cycle
+(one blink, then a double blink). Change the rhythm in the `lid-upper` and
+`lid-lower` keyframes. Visitors who ask their device for reduced motion see
+the R with its eye open.
 
 To preview it, open `index.html` through any static server, e.g.
 `python3 -m http.server` in this folder.
