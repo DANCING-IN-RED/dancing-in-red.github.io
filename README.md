@@ -1,8 +1,9 @@
 # dancing-in-red.github.io
 
-The root of **dancinginred.com**, a holding page with the R logo and three links:
-the link page (`/linkinbio/`), Instagram and contact. It's plain HTML and CSS
-with no build step.
+The root of **dancinginred.com**: a holding page while the full site is being
+built. Just the R logo and one link, "Links", into the link page
+(`/linkinbio/`); tapping the R goes there too. It's plain HTML and CSS with no
+build step.
 
 ```
 index.html        the page
