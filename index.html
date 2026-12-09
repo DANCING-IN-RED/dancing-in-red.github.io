@@ -33,7 +33,33 @@
       <p class="tagline">Independent record label / Music / Gatherings</p>
     </header>
 
-    <img class="mark" src="/assets/mark.png" width="566" height="1000" alt="">
+    <!--
+      The R, boiling: three slightly different hand-redrawn versions of the
+      logo's edges shown in turn at 8 frames per second, like ink redrawn on
+      each frame of a hand-drawn animation. Each version is a fixed SVG
+      displacement (different noise seed), so the browser draws them once and
+      only switches which one is visible. Reduced motion: one still frame.
+    -->
+    <svg class="mark" viewBox="0 0 566 1000" role="img" aria-label="DANCING IN RED R logo">
+      <defs>
+        <filter id="boil-1" x="-4%" y="-3%" width="108%" height="106%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="3" result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+        <filter id="boil-2" x="-4%" y="-3%" width="108%" height="106%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="11" result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+        <filter id="boil-3" x="-4%" y="-3%" width="108%" height="106%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="27" result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+        <image id="r" href="/assets/mark.png" width="566" height="1000" />
+      </defs>
+      <use class="boil boil-1" href="#r" filter="url(#boil-1)" />
+      <use class="boil boil-2" href="#r" filter="url(#boil-2)" />
+      <use class="boil boil-3" href="#r" filter="url(#boil-3)" />
+    </svg>
 
     <nav class="links" aria-label="Links">
       <ul>

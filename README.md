@@ -9,11 +9,20 @@ index.html        the page
 404.html          shown by GitHub Pages for any unknown address
 assets/site.css   styles (same palette as /linkinbio)
 assets/mark.png   pale R logo (transparent)
+assets/grain.png  paper grain for the red ground (same as /linkinbio)
 assets/icon.png   favicon (red R logo)
 assets/apple-touch-icon.png
 assets/fonts/     Instrument Sans (SIL Open Font License)
 .nojekyll
 ```
+
+**The boiling R.** In `index.html` the logo is drawn three times, each through
+an SVG displacement filter with a different noise seed, and `site.css` shows
+them in turn at 8 frames per second, like hand-drawn line boil. To make the
+wobble calmer or stronger, change `scale` (now 9) on the three
+`feDisplacementMap` elements; to change its character, change
+`baseFrequency` (now 0.03). Visitors who ask their device for reduced motion
+see one still frame.
 
 To preview it, open `index.html` through any static server, e.g.
 `python3 -m http.server` in this folder.

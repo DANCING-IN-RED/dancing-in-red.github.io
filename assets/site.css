@@ -37,8 +37,15 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
+/* Same paper ground as /linkinbio: grain matched to the cover + soft wash. */
 html {
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(60% 45% at 18% 12%, rgb(255 70 60 / 0.045), transparent 70%),
+    radial-gradient(70% 55% at 85% 70%, rgb(40 0 0 / 0.07), transparent 70%),
+    url("/assets/grain.png");
+  background-size: 100% 100%, 100% 100%, 128px 128px;
+  background-repeat: no-repeat, no-repeat, repeat;
   color: var(--ink);
   -webkit-text-size-adjust: 100%;
 }
@@ -82,7 +89,38 @@ body {
   justify-self: start;
   height: clamp(13rem, 44svh, 28rem);
   width: auto;
+  aspect-ratio: 566 / 1000;
   margin-block: 2.5rem;
+  overflow: visible;
+}
+
+/* ── The boil ────────────────────────────────────────────────────── */
+/* Three drawings, each visible for one 125 ms frame: 8 fps, on loop. */
+.boil {
+  opacity: 0;
+}
+.boil-1 {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .boil {
+    animation: boil 375ms step-end infinite;
+  }
+  .boil-2 {
+    animation-delay: -250ms;
+  }
+  .boil-3 {
+    animation-delay: -125ms;
+  }
+}
+@keyframes boil {
+  0% {
+    opacity: 1;
+  }
+  33.333%,
+  100% {
+    opacity: 0;
+  }
 }
 
 .links ul {
@@ -169,11 +207,6 @@ a:hover .u, a:focus-visible .u { background-size: 100% 1px; }
 /* ── Motion ──────────────────────────────────────────────────────── */
 
 @media (prefers-reduced-motion: no-preference) {
-  .mark { animation: surface 1600ms var(--ease) 120ms both; }
-  .head, .links { animation: settle 700ms var(--ease) 500ms both; }
+  .mark { animation: surface 1200ms var(--ease) both; }
 }
 @keyframes surface { from { opacity: 0; } to { opacity: 1; } }
-@keyframes settle {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: none; }
-}
