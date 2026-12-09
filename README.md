@@ -1,4 +1,4 @@
-# dancinginred.github.io
+# dancing-in-red.github.io
 
 The root of **dancinginred.com**, a holding page with the R logo and three links:
 the link page (`/linkinbio/`), Instagram and contact. It's plain HTML and CSS
@@ -20,12 +20,12 @@ To preview it, open `index.html` through any static server, e.g.
 
 ## How it fits with /linkinbio
 
-Both repositories live in the GitHub organization **`dancinginred`**:
+Both repositories live in the GitHub organization **`DANCING-IN-RED`** (github.com/DANCING-IN-RED):
 
 | Repository | Address now | Address after the domain switch |
 |---|---|---|
-| `dancinginred.github.io` (this one) | dancinginred.github.io | dancinginred.com |
-| `linkinbio` | dancinginred.github.io/linkinbio | dancinginred.com/linkinbio |
+| `dancing-in-red.github.io` (this one) | dancing-in-red.github.io | dancinginred.com |
+| `linkinbio` | dancing-in-red.github.io/linkinbio | dancinginred.com/linkinbio |
 
 GitHub serves an organization's project repositories under the organization
 site's domain, so `linkinbio` moves to dancinginred.com automatically.
@@ -33,11 +33,11 @@ site's domain, so `linkinbio` moves to dancinginred.com automatically.
 ## Going live: do the steps in this order
 
 **1. Publish on GitHub (dancinginred.com is untouched)**
-1. Create the organization `dancinginred` and the repositories `dancinginred.github.io` and `linkinbio` (empty, no README).
+1. Create the organization `DANCING-IN-RED` and the repositories `dancing-in-red.github.io` and `linkinbio` (empty, no README).
 2. Push both. In each repository, go to Settings → Pages → *Deploy from a branch*:
    - this repository: `main` / `/ (root)`
    - `linkinbio`: `main` / `/docs`
-3. Check https://dancinginred.github.io and https://dancinginred.github.io/linkinbio/.
+3. Check https://dancing-in-red.github.io and https://dancing-in-red.github.io/linkinbio/.
    Put the second one in the Instagram bio if you want to switch from Komi now.
 
 **2. Verify the domain (still nothing visible changes)**
@@ -48,10 +48,10 @@ site's domain, so `linkinbio` moves to dancinginred.com automatically.
 **3. Switch the domain (this replaces GoDaddy's "Launching soon" page)**
 1. In this repository, go to Settings → Pages → Custom domain, enter `dancinginred.com` and save. GitHub commits a `CNAME` file.
    **Don't add the CNAME before this step.** As soon as it exists,
-   dancinginred.github.io (and /linkinbio) redirect to dancinginred.com.
+   dancing-in-red.github.io (and /linkinbio) redirect to dancinginred.com.
 2. At GoDaddy, edit the DNS records:
    - `A` `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (replacing the current GoDaddy A records)
-   - `CNAME` `www` → `dancinginred.github.io`
+   - `CNAME` `www` → `dancing-in-red.github.io`
    - **Leave the MX records (ImprovMX) and the SPF TXT record alone.** They handle email for confess@dancinginred.com.
    - GoDaddy may also need its Website Builder site disconnected from the domain, or domain forwarding turned off, before it accepts the new A records.
 3. Wait for DNS to update (minutes to a few hours). Then tick *Enforce HTTPS* in Settings → Pages.
