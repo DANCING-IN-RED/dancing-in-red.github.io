@@ -9,8 +9,8 @@ build step.
 index.html        the page
 404.html          shown by GitHub Pages for any unknown address
 assets/site.css   styles (same palette as /linkinbio)
-assets/mark.png   pale R logo (transparent)
-assets/grain.png  paper grain for the red ground (same as /linkinbio)
+assets/mark.png   R logo in the brand red #9B0B00 (transparent)
+assets/share.png  picture shown when the link is shared
 assets/icon.png   favicon (red R logo)
 assets/apple-touch-icon.png
 assets/fonts/     Instrument Sans (SIL Open Font License)
@@ -18,7 +18,7 @@ assets/fonts/     Instrument Sans (SIL Open Font License)
 ```
 
 **The blink.** In `index.html` the R logo is the untouched image. Its eye
-(the almond-shaped opening) has two lids drawn in the logo's pale colour and
+(the almond-shaped opening) has two lids drawn in the logo's red and
 clipped to the eye's outline; at rest they sit outside it, so the logo looks
 exactly as drawn. `site.css` closes them for a moment on a 9-second cycle
 (one blink, then a double blink). Change the rhythm in the `lid-upper` and

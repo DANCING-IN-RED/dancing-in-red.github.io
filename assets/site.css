@@ -1,7 +1,7 @@
 /*
  * DANCING IN RED — dancinginred.com holding page
- * The R on the cover's red, and one way in: /linkinbio.
- * Same colours and paper grain as the link page.
+ * The R in the brand red on black, and one way in: /linkinbio.
+ * Two colours only, the same as the link page.
  */
 
 @font-face {
@@ -24,8 +24,8 @@
 }
 
 :root {
-  --bg: #800b0d;
-  --ink: #e1d9d7;
+  --bg: #000;
+  --ink: #9b0b00; /* the logo file's own red */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -33,12 +33,6 @@
 
 html {
   background-color: var(--bg);
-  background-image:
-    radial-gradient(60% 45% at 18% 12%, rgb(255 70 60 / 0.045), transparent 70%),
-    radial-gradient(70% 55% at 85% 70%, rgb(40 0 0 / 0.07), transparent 70%),
-    url("/assets/grain.png");
-  background-size: 100% 100%, 100% 100%, 128px 128px;
-  background-repeat: no-repeat, no-repeat, repeat;
   color: var(--ink);
   -webkit-text-size-adjust: 100%;
 }
@@ -91,8 +85,8 @@ body {
   padding-inline: 0.25rem;
   color: inherit;
   text-decoration: none;
-  font-size: 1.125rem;
-  font-weight: 500;
+  font-size: 1.375rem;
+  font-weight: 600;
   letter-spacing: 0.01em;
 }
 .arrow {
@@ -100,7 +94,7 @@ body {
   height: 0.875rem;
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.25;
+  stroke-width: 1.75;
   stroke-linecap: round;
   stroke-linejoin: round;
   transition: transform 420ms var(--ease);
@@ -112,16 +106,16 @@ body {
   background-image: linear-gradient(currentColor, currentColor);
   background-position: 0 100%;
   background-repeat: no-repeat;
-  background-size: 0% 1px;
+  background-size: 0% 2px;
   padding-bottom: 1px;
   transition: background-size 420ms var(--ease);
 }
-.enter:hover .u, .enter:focus-visible .u { background-size: 100% 1px; }
+.enter:hover .u, .enter:focus-visible .u { background-size: 100% 2px; }
 
 /* ── The blink ───────────────────────────────────────────────────── */
 /*
  * Lids rest just outside the eye (upper −72, lower +82 across the eye axis)
- * and meet when closed; the lower lid's red rim leaves a 6-unit slit. A 9 s cycle: one blink, then a
+ * and meet when closed; the lower lid's black rim leaves a 6-unit slit. A 9 s cycle: one blink, then a
  * quick double blink, like someone listening. First blink ≈ 2.5 s after load.
  *   close ≈ 70 ms (ease-in) · hold ≈ 35 ms · open ≈ 125 ms (ease-out)
  */
